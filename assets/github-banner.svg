@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Maria Clara Ferreira</title>
+  <desc id="description">A dark red banner for a software development, backend, and data engineering student profile.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0808"/>
+      <stop offset="0.58" stop-color="#190707"/>
+      <stop offset="1" stop-color="#2B0000"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#740000"/>
+      <stop offset="0.55" stop-color="#D30000"/>
+      <stop offset="1" stop-color="#FF0000"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F0000"/>
+      <stop offset="1" stop-color="#B50000"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#980000" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect x="0" y="0" width="8" height="320" rx="4" fill="url(#accent)"/>
+  <path d="M8 270H510" stroke="#4F0000" stroke-opacity=".65" stroke-width="1"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="76" y="132" fill="#F5EEEE" font-size="46" font-weight="650" letter-spacing=".2">Maria Clara Ferreira</text>
+    <rect x="78" y="157" width="54" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="78" y="199" fill="#D9CACA" font-size="20" font-weight="400" letter-spacing=".45">Software Development  |  Backend  |  Data Engineering</text>
+    <text x="78" y="244" fill="#9E8989" font-size="13" letter-spacing="2.1">LEARNING THROUGH BUILDING</text>
+  </g>
+
+  <g fill="none" stroke="url(#trace)" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <path d="M744 82h58l24 24h52" stroke-width="2"/>
+    <path d="M744 160h92l24-24h72" stroke-width="2"/>
+    <path d="M744 238h54l27-27h72l23-23h74" stroke-width="2"/>
+    <path d="M896 106v31m80-1v57m37 45v-34" stroke-width="1.5"/>
+  </g>
+
+  <g fill="#2B0000" stroke="#B50000" stroke-width="2">
+    <circle cx="744" cy="82" r="5"/>
+    <circle cx="744" cy="160" r="5"/>
+    <circle cx="744" cy="238" r="5"/>
+    <circle cx="878" cy="106" r="5"/>
+    <circle cx="932" cy="136" r="5"/>
+    <circle cx="1028" cy="190" r="5"/>
+    <circle cx="1095" cy="211" r="5"/>
+  </g>
+
+  <g transform="translate(904 105)" fill="none" stroke="#EB1D1D" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m18 0-18 25 18 25M43 0l18 25-18 25" stroke-opacity=".85" stroke-width="2.5"/>
+    <path d="m36 7-11 36" stroke="#F50F0F" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(1043 72)" fill="none" stroke="#980000" stroke-width="2">
+    <path d="M0 52h24V28h24V4h24" stroke-linejoin="round"/>
+    <circle cx="0" cy="52" r="3" fill="#D30000" stroke="none"/>
+    <circle cx="24" cy="28" r="3" fill="#D30000" stroke="none"/>
+    <circle cx="48" cy="4" r="3" fill="#D30000" stroke="none"/>
+  </g>
+
+  <text x="1106" y="286" fill="#740000" font-family="monospace" font-size="13" letter-spacing="2">01 / BUILD</text>
+</svg>
