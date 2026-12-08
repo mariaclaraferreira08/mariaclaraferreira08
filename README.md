@@ -28,15 +28,7 @@ My long-term career goal is to become a **Data Engineer**, while continuing to d
 
 ## Tech Stack
 
-<p align="center"><strong>Programming Languages</strong>&emsp;&emsp;<strong>Backend</strong><br><img src="https://skillicons.dev/icons?i=python,js&amp;theme=dark" alt="Python and JavaScript" />&emsp;&emsp;<img src="https://skillicons.dev/icons?i=django&amp;theme=dark" alt="Django" /></p>
-
-<br><br>
-
-<p align="center"><strong>Frontend</strong>&emsp;&emsp;<strong>Tools</strong><br><img src="https://skillicons.dev/icons?i=html,css,vue,bootstrap,vite&amp;theme=dark" alt="HTML, CSS, Vue 3, Bootstrap, and Vite" />&emsp;&emsp;<img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&amp;theme=dark" alt="Git, GitHub, VS Code, and PowerShell" /></p>
-
-<br><br>
-
-<p align="center"><strong>Databases &amp; Data Analytics</strong><br><img src="assets/sql-icon.svg" alt="SQL database icon" height="48" />&ensp;<img src="https://skillicons.dev/icons?i=mysql,sqlite&amp;theme=dark" alt="MySQL and SQLite" />&ensp;<a href="https://github.com/microsoft/PowerBI-Icons/blob/24f1db8bdfab951c25db591772140d2f4ec5bc1e/LICENSE"><img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/24f1db8bdfab951c25db591772140d2f4ec5bc1e/SVG/Power-BI.svg" alt="Microsoft Power BI logo (CC BY 4.0)" height="40" /></a>&ensp;<span>Power BI (Learning)</span></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,js,django,html,css,vue,bootstrap,vite,git,github,vscode,powershell,mysql,sqlite&amp;theme=dark&amp;perline=14" alt="Python, JavaScript, Django, HTML, CSS, Vue 3, Bootstrap, Vite, Git, GitHub, VS Code, PowerShell, MySQL, and SQLite" height="28" /> &nbsp; <img src="assets/sql-icon.svg" alt="SQL" height="20" /> &nbsp; <a href="https://github.com/microsoft/PowerBI-Icons/blob/24f1db8bdfab951c25db591772140d2f4ec5bc1e/LICENSE"><img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/24f1db8bdfab951c25db591772140d2f4ec5bc1e/SVG/Power-BI.svg" alt="Power BI" height="20" /></a> <span>Power BI (Learning)</span></p>
 
 ## Featured Projects
 
@@ -70,7 +62,7 @@ A financial management system designed for small businesses. It supports revenue
 
 ## Beyond Coding
 
-I also enjoy exploring video games and game development, and I'm interested in how game-inspired ideas can make everyday tools more engaging.
+I enjoy video games and learning about game development. Creativity and continuous learning motivate me to turn ideas into practical projects.
 
 ## Languages
 
